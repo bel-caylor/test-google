@@ -1,0 +1,19 @@
+<script>
+  // Client-only defaults shared across Alpine apps.
+  window.APP_CTX = {
+    sampleFormDefaults: {
+      date: new Date().toISOString().slice(0, 10),
+      title: 'Sunday Gathering',
+      notes: ''
+    },
+    sampleTips: [
+      'Duplicate sampleApp() to create new modules.',
+      'Store constants here instead of scattering throughout views.',
+      'Merge Sheet-driven data on init() using callRpc().' 
+    ],
+    authHint: 'Only teammates with editor access and the shared code can write to the sheet. Ask your admin for access.',
+    links: {
+      docs: 'https://github.com/google/clasp'
+    }
+  };
+</script>
